@@ -1,7 +1,7 @@
 /* Service worker — Life Organizer 2027 (Sherly Labs)
    Membuat aplikasi tetap bisa dibuka tanpa internet setelah kunjungan pertama. */
-const VERSI = "lo2027-id-v3";
-const INTI = ["./", "./index.html", "./manifest.json", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-192-maskable.png", "./icons/icon-512-maskable.png",
+const VERSI = "lo2027-v4-en";
+const INTI = ["./", "./index.html", "./en.js", "./manifest.json", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-192-maskable.png", "./icons/icon-512-maskable.png",
   "./icons/icon-maskable-192.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png", "./icons/favicon-64.png", "./icons/logo-header.png", "./icons/logo-flat-diamond.png", "./audio/daftar.json"];
 
 self.addEventListener("install", e => {

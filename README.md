@@ -80,3 +80,9 @@ Semua data, foto, dan scan tersimpan hanya di HP pengguna dan tidak pernah diung
 - Ingatkan pembeli untuk menyimpan cadangan (Pengaturan → Simpan cadangan) sebulan sekali.
 - Kalau mengubah `index.html`, naikkan versi di baris `const VERSI` pada `sw.js` (sekarang `lo2027-id-v3`, berikutnya `lo2027-id-v4`) supaya HP pengguna mengambil versi terbaru.
 - Pembeli yang sudah memasang versi lama cukup membuka aplikasi sekali saat online; versi baru otomatis masuk dan datanya tetap aman.
+
+## Versi 4 — English switch (1 Des 2026)
+- Tombol **Bahasa Indonesia / English** di layar pertama dan di Pengaturan. Bahasa dipilih otomatis dari bahasa HP untuk pengguna baru.
+- Semua kata ada di `en.js` (Bahasa → English). Data pengguna tidak diterjemahkan, hanya nama contoh (daftar, papan, kebiasaan).
+- Pengguna baru berbahasa Inggris: daftar dokumen internasional, mata uang $ (bisa diganti: Rp, $, €, £, A$, S$, RM, ₱, ₹, ¥), libur Indonesia bisa dinyalakan.
+- Asisten AI menyusun prompt dalam bahasa yang dipilih; panduan audio dibacakan dalam bahasa yang dipilih.
