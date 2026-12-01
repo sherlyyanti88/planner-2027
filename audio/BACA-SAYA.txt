@@ -1,0 +1,15 @@
+FOLDER AUDIO PANDUAN — Life Organizer 2027
+
+Aplikasi sudah bisa membacakan 5 bab panduan dengan suara bawaan HP.
+Kalau kamu punya rekaman MP3 sendiri, taruh di folder ini dengan nama:
+
+  bab-1.mp3  Cara Memakai Planner Ini
+  bab-2.mp3  Menentukan Target 2027
+  bab-3.mp3  Mengatur Uang Bulanan
+  bab-4.mp3  Review Bulanan yang Jujur
+  bab-5.mp3  Kebiasaan Kecil, Hasil Besar
+
+Lalu tulis nama file yang ada di daftar.json, contoh:
+  ["bab-1","bab-2","bab-3","bab-4","bab-5"]
+
+Bab yang tidak ada di daftar.json otomatis dibacakan suara perangkat.
